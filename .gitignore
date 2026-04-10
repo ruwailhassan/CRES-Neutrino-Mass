@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Allow directories (so Git can traverse)
+!*/
+
+# Keep specific files
+!cresWeb.ipynb
+!PyFFTTools.py
+!.gitignore
